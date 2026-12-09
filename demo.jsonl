@@ -1,0 +1,6 @@
+{"account": "alice", "amount": 30.5}
+{"account": "bob", "amount": 70}
+{"account": "alice", "amount": 69.5}
+{"account": "bob", "amount": 30}
+{"account": "carol", "amount": 100}
+{"account": "alice", "amount": 10}
