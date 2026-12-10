@@ -1,0 +1,2 @@
+BAD sample.txt:13 source=temp: 非法时刻 'oops'
+BAD sample.txt:14 source=hum: 无法识别的记录格式(应为 3 字段数据行或 PERIOD 声明)

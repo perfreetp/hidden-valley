@@ -1,0 +1,15 @@
+# 演示输入:两个源,含周期变更、缺失、迟到、坏行
+temp 0 20.5
+temp 10 21.0
+temp 20 20.8
+hum 5 45.0
+temp 30 21.5
+temp PERIOD 45 15
+temp 50 22.0
+temp 65 22.3
+hum 70 46.0
+temp 110 23.0
+temp 80 99.9
+temp oops 1
+hum bad line here extra
+hum 130 47.5
